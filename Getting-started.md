@@ -16,9 +16,8 @@ You can manually install from source using setup.py.
 
 Using the Client class, we'll store the connection as a state. In this instance, 'connection' is defined as 'c'.
 
-`
+python`
 import wpm_api
-
 c = wpm_api.Client(api_key, api_secret)
 `
 
