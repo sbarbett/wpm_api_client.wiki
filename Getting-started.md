@@ -6,9 +6,9 @@ This client is a set of Python bindings for all of the available endpoints in Ne
 
 The client is available pre-packaged via-pip.
 
-`
+```
 pip install wpm_api_client
-`
+```
 
 You can manually install from source using setup.py.
 
@@ -16,10 +16,10 @@ You can manually install from source using setup.py.
 
 Using the Client class, we'll store the connection as a state. In this instance, 'connection' is defined as 'c'.
 
-python`
+```python
 import wpm_api
 c = wpm_api.Client(api_key, api_secret)
-`
+```
 
 Your api_key and api_secret are located within your WPM user account. Each individual user has their own unique key and secret. This can be found in the UI under Manage Account->Users. Selecting any given username will present a License Key (api_key) and License Password (api_secret).
 
@@ -38,9 +38,9 @@ There are 8 classes available, each a different service within the WPM product.
 
 A service's class is invoked as a method of our base connection. In turn, each class contains a set of sub-methods representing actions.
 
-`
+```python
 c.service(args)
-`
+```
 
 Args:
 
