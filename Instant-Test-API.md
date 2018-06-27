@@ -1,0 +1,1 @@
+Methods for running instant test jobs. An instant test is a quick check of a URL containing basic load information.
