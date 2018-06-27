@@ -27,14 +27,14 @@ Your api_key and api_secret are located within your WPM user account. Each indiv
 
 There are 8 classes available, each a different service within the WPM product.
 
-* Alert
-* File
-* Instant Test
-* Load
-* Maintenance
-* Monitor
-* Rum
-* Script
+* [Alert](https://github.com/neustar/wpm_api_client/wiki/Alerting-API)
+* [File](https://github.com/neustar/wpm_api_client/wiki/File-API)
+* [Instant Test](https://github.com/neustar/wpm_api_client/wiki/Instant-Test-API)
+* [Load](https://github.com/neustar/wpm_api_client/wiki/Load-Test-API)
+* [Maintenance](https://github.com/neustar/wpm_api_client/wiki/Maintenance-API)
+* [Monitor](https://github.com/neustar/wpm_api_client/wiki/Monitoring-API)
+* [Rum](https://github.com/neustar/wpm_api_client/wiki/Real-User-Measurements-API)
+* [Script](https://github.com/neustar/wpm_api_client/wiki/Scripting-API)
 
 A service's class is invoked as a method of our base connection. In turn, each class contains a set of sub-methods representing actions.
 
