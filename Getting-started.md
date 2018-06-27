@@ -42,6 +42,6 @@ A service's class is invoked as a method of our base connection. In turn, each c
 c.service(args)
 ```
 
-Args:
+**Args:**
 
-service_id -- An semi-optional argument, only required for methods modifying a particular item within the service.
+_service_id_ -- An semi-optional argument, only required for methods modifying a particular item within the service.
