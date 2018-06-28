@@ -39,9 +39,9 @@ There are 8 classes available, each a different service within the WPM product.
 A service's class is invoked as a method of our base connection. In turn, each class contains a set of sub-methods representing actions.
 
 ```python
-service = c.service(args)
+service = c.service(service_id)
 ```
 
-**Args:**
+**Arguments:**
 
 _service_id_ -- An semi-optional argument, only required for methods modifying a particular item within the service.
