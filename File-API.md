@@ -55,3 +55,19 @@ c.file('service_id').delete()
 ```
 
 ## <a name="upload">upload</a>
+
+**upload**(string file_path, string mime_type)
+
+Upload a file
+
+**Arguments:**
+
+&emsp;&emsp;_file_path_ - Path to the file on the system making the request
+
+&emsp;&emsp;_mime_type_ - The file's MIME type - The client will guess if not specified
+
+**Example:**
+
+```python
+c.file().upload('~/myfile.txt', 'text/plain')
+```
