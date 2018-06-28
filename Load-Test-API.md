@@ -200,27 +200,27 @@ Schedule a test
 
 &emsp;&emsp;_region_ - The geographic region where the load will be generated from
 
-&emsp;&emsp;&emsp;&emsp;^**US_WEST**
+&emsp;&emsp;&emsp;&emsp;<small>**US_WEST**</small>
 
-&emsp;&emsp;&emsp;&emsp;^**US_EAST**
+&emsp;&emsp;&emsp;&emsp;<small>**US_EAST**</small>
 
-&emsp;&emsp;&emsp;&emsp;^**EU_WEST**
+&emsp;&emsp;&emsp;&emsp;<small>**EU_WEST**</small>
 
-&emsp;&emsp;&emsp;&emsp;^**AP_SOUTHEAST**
+&emsp;&emsp;&emsp;&emsp;<small>**AP_SOUTHEAST**</small>
 
-&emsp;&emsp;&emsp;&emsp;^**AP_NORTHEAST**
+&emsp;&emsp;&emsp;&emsp;<small>**AP_NORTHEAST**</small>
 
-&emsp;&emsp;&emsp;&emsp;^**SA_EAST**
+&emsp;&emsp;&emsp;&emsp;<small>**SA_EAST**</small>
 
 &emsp;&emsp;_start_ - The date and time to begin the test in ISO 8601 format
 
 &emsp;&emsp;_scripts_ - An array of script objects to be executed in the test
 
-&emsp;&emsp;&emsp;&emsp;^**{"percentage": int, "scriptId": string}**
+&emsp;&emsp;&emsp;&emsp;<small>**{"percentage": int, "scriptId": string}**</small>
 
 &emsp;&emsp;_parts_ - The load test plan (represents users over time) as an array of objects
 
-&emsp;&emsp;&emsp;&emsp;^**{"duration": int, "maxUsers": int, "type": string}**
+&emsp;&emsp;&emsp;&emsp;<small>**{"duration": int, "maxUsers": int, "type": string}**</small>
 
 &emsp;&emsp;_(optional) override_ - An override code that alters test behavior
 
