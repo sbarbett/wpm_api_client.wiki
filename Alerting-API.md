@@ -35,3 +35,13 @@ c.alert().create('test policy', ['test1@example.com', 'test2@example.com'], 3, d
 ```
 
 ## <a name="list">list</a>
+
+**list**()
+
+Retrieve a list of policies ordered by date in descending order
+
+**Example:**
+
+```python
+c.alert().list()
+```
