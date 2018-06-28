@@ -4,11 +4,11 @@ Methods for creating and/or modifying existing alerting policies.
 
 * create()
 
-&emsp;Create a new alert policy
+&emsp;&emsp;Create a new alert policy
 
 * list()
 
-&emsp;Retrieve a list of policies ordered by date in descending order
+&emsp;&emsp;Retrieve a list of policies ordered by date in descending order
 
 ## list
 
