@@ -2,14 +2,14 @@ Methods for creating and/or modifying existing alerting policies.
 
 # Method summary
 
-* create()
+**[create()](#create)**
 
 &emsp;&emsp;Create a new alert policy
 
-* list()
+**[list()](#list)**
 
 &emsp;&emsp;Retrieve a list of policies ordered by date in descending order
 
-## list
+## <a name="create">create</a>
 
-## list
+## <a name="list">list</a>
