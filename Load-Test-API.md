@@ -200,7 +200,7 @@ Schedule a test
 
 &emsp;&emsp;_region_ - The geographic region where the load will be generated from
 
-&emsp;&emsp;&emsp;&emsp;<small>**US_WEST**</small>
+######&emsp;&emsp;&emsp;&emsp;**US_WEST**
 
 &emsp;&emsp;&emsp;&emsp;<small>**US_EAST**</small>
 
