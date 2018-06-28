@@ -222,4 +222,4 @@ Schedule a test
 
 &emsp;&emsp;&emsp;&emsp;_{"duration": int, "maxUsers": int, "type": string}_
 
-&emsp;&emsp;_(optional) override_ - An override code that alters test behavior (may be provided by Neustar)
+&emsp;&emsp;_(optional) override_ - An override code that alters test behavior
