@@ -64,7 +64,7 @@ Upload a file
 
 &emsp;&emsp;_file_path_ - Path to the file on the system making the request
 
-&emsp;&emsp;_mime_type_ - The file's MIME type - The client will guess if not specified
+&emsp;&emsp;_(optional) mime_type_ - The file's MIME type - The client will guess if not specified
 
 **Example:**
 
