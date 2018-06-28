@@ -22,6 +22,8 @@ Methods for uploading and managing data files (technically a subset of the Scrip
 
 **list**()
 
+List all files in account
+
 **Example:**
 
 ```python
@@ -32,6 +34,8 @@ c.file().list()
 
 **retrieve**()
 
+Retrieve file info
+
 **Example:**
 
 ```python
@@ -39,5 +43,15 @@ c.file('service_id').retrieve()
 ```
 
 ## <a name="delete">delete</a>
+
+**delete**()
+
+Delete a file
+
+**Example:**
+
+```python
+c.file('service_id').delete()
+```
 
 ## <a name="upload">upload</a>
