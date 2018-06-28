@@ -14,7 +14,7 @@ You can manually install from source using setup.py.
 
 ## Creating a connection
 
-Using the Client class, we'll store the connection as a state. In this instance, 'connection' is defined as 'c'.
+Using the Client class, we'll store the connection as a state. In this instance (and for all examples in this documentation), 'connection' is defined as 'c'.
 
 ```python
 import wpm_api
