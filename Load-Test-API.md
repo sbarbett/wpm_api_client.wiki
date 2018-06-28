@@ -223,3 +223,9 @@ Schedule a test
 &emsp;&emsp;&emsp;&emsp;_{"duration": int, "maxUsers": int, "type": string}_
 
 &emsp;&emsp;_(optional) override_ - An override code that alters test behavior
+
+**Example:**
+
+```python
+c.load().schedule('my test', 'US_EAST', '2018-06-28T15:25:07+00:00', [{"percentage": 50, "scriptId": "myscript1"}, {"percentage": 50, "scriptId": "myscript2"}], [{"duration": 15, "maxUsers": 25, "type": "RAMP"}, {"duration": 15, "maxUsers": 50, "type": "CONSTANT"}])
+```
