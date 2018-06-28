@@ -44,4 +44,4 @@ service = c.service(service_id)
 
 **Arguments:**
 
-_service_id_ -- An semi-optional argument, only required for methods modifying a particular item within the service.
+_service_id_ - An semi-optional argument, only required for methods modifying a particular item within the service.
