@@ -24,11 +24,19 @@ Methods for uploading and managing data files (technically a subset of the Scrip
 
 **Example:**
 
-``python
+```python
 c.file().list()
-``
+```
 
 ## <a name="retrieve">retrieve</a>
+
+**retrieve**()
+
+**Example:**
+
+```python
+c.file('service_id').retrieve()
+```
 
 ## <a name="delete">delete</a>
 
