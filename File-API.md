@@ -2,19 +2,19 @@ Methods for uploading and managing data files (technically a subset of the Scrip
 
 # Method summary
 
-**[list](#list)**
+**[list()](#list)**
 
 &emsp;&emsp;List all files in account
 
-**[retrieve](#retrieve)**
+**[retrieve()](#retrieve)**
 
 &emsp;&emsp;Retrieve file info
 
-**[delete](#delete)**
+**[delete()](#delete)**
 
 &emsp;&emsp;Delete a file
 
-**[upload](#upload)**
+**[upload()](#upload)**
 
 &emsp;&emsp;Upload a file
 
