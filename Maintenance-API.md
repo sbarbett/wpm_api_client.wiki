@@ -62,6 +62,16 @@ c.maintenance().create('My Window', '2018-07-19T15:20:51+00:00', ['monitor_id1',
 
 ## <a name="list">list</a>
 
+**list**()
+
+List all maintenance windows in the account
+
+**Example:**
+
+```python
+c.maintenance().list()
+```
+
 ## <a name="get">get</a>
 
 ## <a name="update">update</a>
