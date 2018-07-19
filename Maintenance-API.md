@@ -24,11 +24,41 @@ Methods for creating and managing monitoring maintenance windows.
 
 ## <a name="create">create</a>
 
-**create**(string name, string start_date, string monitor, int duration, **kwargs)
+**create**(string name, string start_date, array monitor, int duration, **kwargs)
 
 Create a new window and configure monitors for use
 
 **Arguments:**
+
+&emsp;&emsp;_name_ - Name of the maintenance window
+
+&emsp;&emsp;_start_date_ - Start time in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
+
+&emsp;&emsp;_monitor_ - An array of monitor IDs affected by the maintenance window
+
+&emsp;&emsp;_duration_ - Length of the maintenance window in minutes
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_description_ - A description of the window
+
+&emsp;&emsp;_recurrence_ - How often the maintenance repeats
+
+&emsp;&emsp;&emsp;&emsp;**W for weekly**
+
+&emsp;&emsp;&emsp;&emsp;**M for monthly**
+
+&emsp;&emsp;&emsp;&emsp;**Y for yearly**
+
+&emsp;&emsp;&emsp;&emsp;**1 for one-time (default)**
+
+&emsp;&emsp;_alert_ - Whether or not to alert during maintenance (true or false)
+
+**Example:**
+
+```python
+c.maintenance().create('My Window', '2018-07-19T15:20:51+00:00', ['monitor_id1', 'monitor_id2'], description='weekly window', recurrence='W', alert=False)
+```
 
 ## <a name="list">list</a>
 
