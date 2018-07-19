@@ -98,13 +98,13 @@ Update an existing maintenance window
 
 &emsp;&emsp;_recurrence_ - How often the maintenance repeats
 
-&emsp;&emsp;&emsp;&emsp;W for weekly
+&emsp;&emsp;&emsp;&emsp;**W for weekly**
 
-&emsp;&emsp;&emsp;&emsp;M for monthly
+&emsp;&emsp;&emsp;&emsp;**M for monthly**
 
-&emsp;&emsp;&emsp;&emsp;Y for yearly
+&emsp;&emsp;&emsp;&emsp;**Y for yearly**
 
-&emsp;&emsp;&emsp;&emsp;1 for one-time (default)
+&emsp;&emsp;&emsp;&emsp;**1 for one-time (default)**
 
 &emsp;&emsp;_alert_ - Whether or not to alert during maintenance (true or false)
 
