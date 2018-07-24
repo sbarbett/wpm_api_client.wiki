@@ -162,3 +162,20 @@ c.script().retrieve()
 
 ## <a name="update">update</a>
 
+**update**()
+
+Update an existing script
+
+**Arguments:**
+
+&emsp;&emsp;_name_ - Name of the script
+
+&emsp;&emsp;_body_ - Contents of the test script
+
+&emsp;&emsp;_validation_bypassed_ - Whether to bypass script validation (False by default)
+
+**Example:**
+
+```python
+c.script('script_id').update('Check example.com', 'var driver = openBrowser(); beginTransaction(function(tx) { beginStep(function(step) { driver.get("http://www.example.com/"); }); });', validation_bypassed=True)
+```
