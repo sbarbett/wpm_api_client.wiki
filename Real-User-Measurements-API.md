@@ -108,9 +108,58 @@ c.rum('beacon_id').delete()
 
 ## <a name="data_summary">data_summary</a>
 
+**data_summary**(**kwargs)
+
+Recent RUM data aggregated into a summary
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_minutes_ - Number of minutes (between 1 and 60) to aggregate (default is 5)
+
+**Example:**
+
+```python
+# Not supplying a beacon ID will return all beacons
+c.rum('beacon_id').data_summary(minutes=20)
+```
+
 ## <a name="data_recent">data_recent</a>
 
+**data_recent**(**kwargs)
+
+Returns recently-aggregated minute-level RUM data
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_minutes_ - Number of minutes (between 1 and 60) to aggregate (default is 5)
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_recent(minutes=20)
+```
+
 ## <a name="data_ts">data_ts</a>
+
+**data_ts**(string start, string end, **kwargs)
+
+Returns RUM time series data for a given period
+
+**Arguments:**
+
+&emsp;&emsp;_start_ - Start date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_end_ - End date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_type_ - If 'daily' this will return day-level aggregated data, otherwise it's minute-level
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_ts('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', type='daily')
+```
 
 ## <a name="data_raw">data_raw</a>
 
