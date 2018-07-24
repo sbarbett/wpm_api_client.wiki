@@ -82,7 +82,7 @@ Create a new monitor
 
 &emsp;&emsp;_dns_settings_ -- A JSON object containing DNS monitor settings
 
-```json
+```javascript
 {
     "timeout": int,
     "lookups": array
@@ -91,7 +91,7 @@ Create a new monitor
 
 &emsp;&emsp;The lookups array contains another object with the following
 
-```json
+```javascript
 {
     "lookupType": string ("A" or "AAAA"),
     "authoritative": boolean,
