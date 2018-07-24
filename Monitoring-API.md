@@ -82,14 +82,14 @@ Create a new monitor
 
 &emsp;&emsp;_dns_settings_ -- A JSON object containing DNS monitor settings
 
-&emsp;&emsp;```json
+```json
 {
     "timeout": "int",
     "lookups": "array"
 }
 ```
 
-&emsp;&emsp;The lookups array contains another object with the following
+&emsp;&emsp;The "lookups" array contains objects with the following
 
 ```json
 {
@@ -98,6 +98,50 @@ Create a new monitor
     "hostname": "string",
     "dnsServer": "string",
     "expectedIps": "string of comma-separated IP addresses"
+}
+```
+
+&emsp;&emsp;_ping_settings_ - A JSON object containing PING monitor settings
+
+```json
+{
+    "timeout": "int",
+    "host": "string"
+}
+```
+
+&emsp;&emsp;_pop_settings_ - A JSON object containing POP monitor settings
+
+```json
+{
+    "timeout": "int",
+    "server": "string",
+    "username": "string",
+    "password": "string"
+}
+```
+
+&emsp;&emsp;_port_settings_ - A JSON object containing PORT monitor settings
+
+```json
+{
+    "timeout": "int",
+    "server": "string",
+    "port": "int",
+    "protocol": "string ('tcp' or 'udp')",
+    "command": "string",
+    "expected_response": "string",
+    "data_format": "string ('ascii' or 'raw')"
+}
+```
+
+&emsp;&emsp;_smtp_settings_ - A JSON object containing SMTP monitor settings
+
+```json
+{
+    "timeout": "int",
+    "server": "string",
+    "email": "string"
 }
 ```
 
