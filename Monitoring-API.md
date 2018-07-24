@@ -52,7 +52,27 @@ Create a new monitor
 
 &emsp;&emsp;_name_ - Name of the monitor
 
-&emsp;&emsp;_interval_ - Duration for which the monitor will run from each location
+&emsp;&emsp;_interval_ - Duration for which the monitor will run from each location. Valid intervals:
+
+&emsp;&emsp;&emsp;&emsp;**1**
+
+&emsp;&emsp;&emsp;&emsp;**2**
+
+&emsp;&emsp;&emsp;&emsp;**3**
+
+&emsp;&emsp;&emsp;&emsp;**4**
+
+&emsp;&emsp;&emsp;&emsp;**5**
+
+&emsp;&emsp;&emsp;&emsp;**10**
+
+&emsp;&emsp;&emsp;&emsp;**15**
+
+&emsp;&emsp;&emsp;&emsp;**20**
+
+&emsp;&emsp;&emsp;&emsp;**30**
+
+&emsp;&emsp;&emsp;&emsp;**60**
 
 &emsp;&emsp;_locations_ - A list of locations to run from (comma-separated)
 
@@ -148,14 +168,86 @@ Create a new monitor
 **Examples:**
 
 ```python
+# Script
+c.montior().create('My Script Monitor', 10, 'washingtondc,sanfrancisco', test_script='script_id', description='script monitor', alert_policy='policy_id', browser='CHROME', active=True)
 
+# DNS
+c.monitor().create('My DNS Monitor', 10, 'washingtondc,sanfrancisco', type='DNS', dns_settings={"timeout": 5000, "lookups": {"lookupType": "A", "authoritative": True, "hostname": "my.hostname.com", "dnsServer": "my.dnsserver.com", "expectedIps": "1.1.1.1,2.2.2.2"}}, description='dns monitor', alert_policy='policy_id', active=True)
 ```
 
 ## <a name="list">list</a>
 
+**list**()
+
+List all monitors associated with the account
+
+**Example:**
+
+```python
+c.monitor().list()
+```
+
 ## <a name="get">get</a>
 
+**get**()
+
+Get monitor information by ID
+
+**Example:**
+
+```python
+c.monitor('monitor_id').get()
+```
+
 ## <a name="update">update</a>
+
+**update**(**kwargs)
+
+Update existing monitor by ID
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_name_ - Name of the monitor
+
+&emsp;&emsp;_description_ - Description of the monitor
+
+&emsp;&emsp;_interval_ - Duration for which the monitor will run from each location. Valid intervals:
+
+&emsp;&emsp;&emsp;&emsp;**1**
+
+&emsp;&emsp;&emsp;&emsp;**2**
+
+&emsp;&emsp;&emsp;&emsp;**3**
+
+&emsp;&emsp;&emsp;&emsp;**4**
+
+&emsp;&emsp;&emsp;&emsp;**5**
+
+&emsp;&emsp;&emsp;&emsp;**10**
+
+&emsp;&emsp;&emsp;&emsp;**15**
+
+&emsp;&emsp;&emsp;&emsp;**20**
+
+&emsp;&emsp;&emsp;&emsp;**30**
+
+&emsp;&emsp;&emsp;&emsp;**60**
+
+&emsp;&emsp;_test_script_ - ID of the test script the monitor should run
+
+&emsp;&emsp;_locations_ - A list of locations to run from (comma-separated)
+
+&emsp;&emsp;_alert_policy_ - ID of the alert policy the monitor should run
+
+&emsp;&emsp;_browser_ - Specifies the browser type (for RBU), CHROME or FF (Firefox)
+
+&emsp;&emsp;_active_ - Whether to activate the monitor after creating (True or False)
+
+***Example:***
+
+```python
+
+```
 
 ## <a name="delete">delete</a>
 
