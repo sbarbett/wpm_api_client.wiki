@@ -44,6 +44,69 @@ Methods for creating and managing service monitors.
 
 ## <a name="create">create</a>
 
+**create**(string name, int interval, string locations, **kwargs)
+
+Create a new monitor
+
+**Arguments:**
+
+&emsp;&emsp;_name_ - Name of the monitor
+
+&emsp;&emsp;_interval_ - Duration for which the monitor will run from each location
+
+&emsp;&emsp;_locations_ - A list of locations to run from (comma-separated)
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_test_script_ - ID of the test script the monitor should run
+
+&emsp;&emsp;_description_ - Description of the monitor
+
+&emsp;&emsp;_alert_policy_ - ID of the alert policy the monitor should run
+
+&emsp;&emsp;_browser_ - Specifies the browser type (for RBU), CHROME or FF (Firefox)
+
+&emsp;&emsp;_active_ - Whether to activate the monitor after creating (True or False)
+
+&emsp;&emsp;_type_ - Set a network monitor type (leave blank for script-based monitors)
+
+&emsp;&emsp;&emsp;&emsp;**DNS**
+
+&emsp;&emsp;&emsp;&emsp;**PING**
+
+&emsp;&emsp;&emsp;&emsp;**SMTP**
+
+&emsp;&emsp;&emsp;&emsp;**POP**
+
+&emsp;&emsp;&emsp;&emsp;**PORT**
+
+&emsp;&emsp;_dns_settings_ -- A JSON object containing DNS monitor settings
+
+```json
+{
+    "timeout": int,
+    "lookups": array
+}
+```
+
+&emsp;&emsp;The lookups array contains another object with the following
+
+```json
+{
+    "lookupType": string ("A" or "AAAA"),
+    "authoritative": boolean,
+    "hostname": string,
+    "dnsServer": string,
+    "expectedIps": string of comma-separated IP addresses
+}
+```
+
+**Examples:**
+
+```python
+
+```
+
 ## <a name="list">list</a>
 
 ## <a name="get">get</a>
