@@ -82,22 +82,22 @@ Create a new monitor
 
 &emsp;&emsp;_dns_settings_ -- A JSON object containing DNS monitor settings
 
-```javascript
+```json
 {
-    "timeout": int,
-    "lookups": array
+    "timeout": "int",
+    "lookups": "array"
 }
 ```
 
 &emsp;&emsp;The lookups array contains another object with the following
 
-```javascript
+```json
 {
-    "lookupType": string ("A" or "AAAA"),
-    "authoritative": boolean,
-    "hostname": string,
-    "dnsServer": string,
-    "expectedIps": string of comma-separated IP addresses
+    "lookupType": "string ('A' or 'AAAA')",
+    "authoritative": "boolean",
+    "hostname": "string",
+    "dnsServer": "string",
+    "expectedIps": "string of comma-separated IP addresses"
 }
 ```
 
