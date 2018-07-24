@@ -82,7 +82,7 @@ Create a new monitor
 
 &emsp;&emsp;_dns_settings_ -- A JSON object containing DNS monitor settings
 
-```json
+&emsp;&emsp;```json
 {
     "timeout": "int",
     "lookups": "array"
