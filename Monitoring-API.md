@@ -246,18 +246,86 @@ Update existing monitor by ID
 ***Example:***
 
 ```python
-
+c.monitor('monitor_id').update(name='New Name', description='new description', interval=30, test_script='script_id', locations='bucharest,charlotte', alert_policy='policy_id', browser='FF', active=False)
 ```
 
 ## <a name="delete">delete</a>
 
+**delete**()
+
+Delete a monitor
+
+**Example:**
+
+```python
+c.monitor('monitor_id').delete()
+```
+
 ## <a name="samples">samples</a>
 
+**samples**(string start_date, string end_date)
+
+Returns all samples for a given time period at a high level
+
+**Arguments:**
+
+&emsp;&emsp;_start_date_ - Start date in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
+
+&emsp;&emsp;_end_date_ - End date in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format
+
+**Example:**
+
+```python
+c.monitor('monitor_id').samples('2018-07-22', '2018-07-24')
+```
 ## <a name="raw_sample_data">raw_sample_data</a>
+
+**raw_sample_data**(string sample_id)
+
+Returns the HAR (HTTP Archive) for a given sample
+
+**Arguments:**
+
+&emsp;&emsp;_sample_id_ - ID of the sample to retrieve
+
+**Example:**
+
+```python
+c.monitor('monitor_id').raw_sample_data('sample_id')
+```
 
 ## <a name="aggregate_sample_data">aggregate_sample_data</a>
 
+**aggregate_sample_data**()
+
+Returns aggregated sample information for a given time period
+
+**Example:**
+
+```python
+c.monitor('monitor_id').aggregate_sample_data()
+```
+
 ## <a name="summary">summary</a>
+
+**summary**()
+
+Returns all of the data found when viewing your list of monitors in the portal
+
+**Example:**
+
+```python
+c.monitor('monitor_id').summary()
+```
 
 ## <a name="locations">locations</a>
 
+**locations**()
+
+Returns a list of all available monitoring locations
+
+**Example:**
+
+```python
+c.monitor().locations()
+```
