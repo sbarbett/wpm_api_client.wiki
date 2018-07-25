@@ -235,7 +235,112 @@ c.rum('beacon_id').data_raw('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', offs
 
 ## <a name="data_analysis">data_analysis</a>
 
+**data_analysis**(string start, string end, **kwargs)
+
+Returns RUM raw data filtered by request params for a given time period
+
+**Arguments:**
+
+&emsp;&emsp;_start_ - Start date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_end_ - End date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_group_by_ - Key to group by. Required if 'overtime' is not set to 1
+
+&emsp;&emsp;_overtime_ - Set this flag to 1 if you want results to be returned over time
+
+&emsp;&emsp;_url_ - Regex to filter samples by url
+
+&emsp;&emsp;_browser_ - Filter samples by browser
+
+&emsp;&emsp;&emsp;&emsp;**chrome**
+
+&emsp;&emsp;&emsp;&emsp;**firefox**
+
+&emsp;&emsp;&emsp;&emsp;**IE**
+
+&emsp;&emsp;&emsp;&emsp;**android**
+
+&emsp;&emsp;_connection_type_ - Filter samples by connection type
+
+&emsp;&emsp;&emsp;&emsp;**ocx**
+
+&emsp;&emsp;&emsp;&emsp;**tx**
+
+&emsp;&emsp;&emsp;&emsp;**dsl**
+
+&emsp;&emsp;&emsp;&emsp;**cable**
+
+&emsp;&emsp;&emsp;&emsp;**isdn**
+
+&emsp;&emsp;&emsp;&emsp;**mobile wireless**
+
+&emsp;&emsp;_country_ - Filter samples by country
+
+&emsp;&emsp;_jserr_ - Regex to filter samples by JS error filename or string
+
+&emsp;&emsp;_ipr_ - Filter samples by IP reputation score
+
+&emsp;&emsp;&emsp;&emsp;**1 - Very Low Risk**
+
+&emsp;&emsp;&emsp;&emsp;**2 - Low Risk**
+
+&emsp;&emsp;&emsp;&emsp;**3 - Moderate Risk**
+
+&emsp;&emsp;&emsp;&emsp;**4 - High Risk**
+
+&emsp;&emsp;&emsp;&emsp;**5 - Very High Risk**
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_analysis('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', overtime=1, ipr=3)
+```
+
 ## <a name="data_ol_ts">data_ol_ts</a>
+
+**data_ol_ts**(string start, string end)
+
+Returns RUM object-level time series data for a given time period
+
+**Arguments:**
+
+&emsp;&emsp;_start_ - Start date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_end_ - End date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_ol_ts('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z')
+```
 
 ## <a name="data_ol_outlier">create</a>
 
+**data_ol_outlier**(string start, string end, string group_by)
+
+Returns grouped outlying page resources
+
+**Arguments:**
+
+&emsp;&emsp;_start_ - Start date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_end_ - End date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_group_by_ - Key to group the data by
+
+&emsp;&emsp;&emsp;&emsp;**resource**
+
+&emsp;&emsp;&emsp;&emsp;**domain**
+
+&emsp;&emsp;&emsp;&emsp;**location_resource**
+
+&emsp;&emsp;&emsp;&emsp;**location_domain**
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_ol_outlier('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', 'domain')
+```
