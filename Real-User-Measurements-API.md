@@ -163,6 +163,76 @@ c.rum('beacon_id').data_ts('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', type=
 
 ## <a name="data_raw">data_raw</a>
 
+**data_raw**(string start, string end, **kwargs)
+
+Returns samples of raw data collected for a given time period
+
+**Arguments:**
+
+&emsp;&emsp;_start_ - Start date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+&emsp;&emsp;_end_ - End date formatted in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)
+
+**Keyword Arguments:**
+
+&emsp;&emsp;_offset_ - Position to start in the return list. Default is 0
+
+&emsp;&emsp;_limit_ - Number of results to return. Default (and max) is 2000
+
+&emsp;&emsp;_order_by_ - Set to 'asc' (ascending) or 'desc' (descending) to sort by load time
+
+&emsp;&emsp;_errors_only_ - Set to 1 to only return JavaScript errors
+
+&emsp;&emsp;_exact_url_ - Filter raw samples by exact url
+
+&emsp;&emsp;_url_ - Filter raw samples by url using a regular expression
+
+&emsp;&emsp;_browser_ - Filter raw samples by browser
+
+&emsp;&emsp;&emsp;&emsp;**chrome**
+
+&emsp;&emsp;&emsp;&emsp;**firefox**
+
+&emsp;&emsp;&emsp;&emsp;**IE**
+
+&emsp;&emsp;&emsp;&emsp;**android**
+
+&emsp;&emsp;_connection_type_ - Filter raw samples by connection type
+
+&emsp;&emsp;&emsp;&emsp;**ocx**
+
+&emsp;&emsp;&emsp;&emsp;**tx**
+
+&emsp;&emsp;&emsp;&emsp;**dsl**
+
+&emsp;&emsp;&emsp;&emsp;**cable**
+
+&emsp;&emsp;&emsp;&emsp;**isdn**
+
+&emsp;&emsp;&emsp;&emsp;**mobile wireless**
+
+&emsp;&emsp;_country_ - Filter raw samples by country
+
+&emsp;&emsp;_jserr_ - Regex to filter raw samples by JS error filename or string
+
+&emsp;&emsp;_ipr_ - Filter raw samples by IP reputation score
+
+&emsp;&emsp;&emsp;&emsp;**1 - Very Low Risk**
+
+&emsp;&emsp;&emsp;&emsp;**2 - Low Risk**
+
+&emsp;&emsp;&emsp;&emsp;**3 - Moderate Risk**
+
+&emsp;&emsp;&emsp;&emsp;**4 - High Risk**
+
+&emsp;&emsp;&emsp;&emsp;**5 - Very High Risk**
+
+**Example:**
+
+```python
+c.rum('beacon_id').data_raw('2012-06-01T00:00:00Z', '2012-06-05T00:00:00Z', offset=2001, limit=1000, order_by='asc', errors_only=1, browser='android')
+```
+
 ## <a name="data_analysis">data_analysis</a>
 
 ## <a name="data_ol_ts">data_ol_ts</a>
