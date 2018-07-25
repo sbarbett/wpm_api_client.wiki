@@ -39,7 +39,7 @@ Retrieve file info
 **Example:**
 
 ```python
-c.file('service_id').retrieve()
+c.file('file_id').retrieve()
 ```
 
 ## <a name="delete">delete</a>
@@ -51,7 +51,7 @@ Delete a file
 **Example:**
 
 ```python
-c.file('service_id').delete()
+c.file('file_id').delete()
 ```
 
 ## <a name="upload">upload</a>
