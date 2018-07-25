@@ -216,11 +216,22 @@ Schedule a test
 
 &emsp;&emsp;_scripts_ - An array of script objects to be executed in the test
 
-&emsp;&emsp;&emsp;&emsp;**{"percentage": int, "scriptId": string}**
+```json
+{
+    "percentage": "int",
+    "scriptId": "string"
+}
+```
 
 &emsp;&emsp;_parts_ - The load test plan (represents users over time) as an array of objects
 
-&emsp;&emsp;&emsp;&emsp;**{"duration": int, "maxUsers": int, "type": string}**
+```json
+{
+    "duration": "int",
+    "maxUsers": "int",
+    "type": "string"
+}
+```
 
 &emsp;&emsp;_(optional) override_ - An override code that alters test behavior
 
